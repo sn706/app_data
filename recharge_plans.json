@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "operatorCount": 1,
+  "operators": [
+    {
+      "id": 1,
+      "operatorName": "Jio",
+      "category": "Mobile",
+      "state": "Kerala",
+      "webUrls": [
+        {
+          "name": "പ്ലാൻ വിവരങ്ങളറിയാൻ",
+          "url": "https://www.plansinfo.com/mobile/jio/kerala"
+        }
+      ],
+      "appLinks": [
+        {
+          "appName": "My Jio App",
+          "link": "https://play.google.com/store/apps/details?id=com.jio.myjio"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Customer Care",
+          "number": "199"
+        },
+        {
+          "name": "Customer care mobile complaint helpline number (Dial from Jio number-Toll Free)",
+          "number": "198"
+        },
+        {
+          "name": "Enquiry about details on mobile recharges, data balance, validity, offers, etc. (Dial from Jio number-Toll Free)",
+          "number": "1991"
+        },
+        {
+          "name": "Tele-verification and activation of HD calls and data services on mobile (Dial from Jio number-Toll Free)",
+          "number": "1977"
+        },
+        {
+          "name": "Customer care helpline number for mobile users (Dial from non-Jio number)",
+          "number": "1800-889-9999"
+        },
+        {
+          "name": "International Roaming Help-Desk Number for users outside India (No Charges)",
+          "number": "+917018899999"
+        },
+        {
+          "name": "Helpline number for porting your mobile number to Jio or get a new Jio number",
+          "number": "18608933333"
+        }
+      ],
+      "whatsappNumbers": [
+        {
+          "name": "Mobile Related",
+          "number": "7000770007"
+        }
+      ]
+    }
+  ]
+}
