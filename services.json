@@ -1,12 +1,335 @@
 {
   "schemaVersion": 1,
-  "serviceCount": 99,
+  "serviceCount": 144,
   "services": [
+    {
+      "id": 134,
+      "title": "Alappuzha District Fire Office",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Alappuzha",
+      "emoji": "🚒",
+      "description": "District Fire & Rescue Office, Alappuzha",
+      "numbers": [
+        {
+          "name": "District Fire Office",
+          "number": "04772230303"
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "title": "Ernakulam Fire & Rescue Office",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Ernakulam",
+      "emoji": "🚒",
+      "description": "District & Regional Fire Office, Kadavanthra, Ernakulam",
+      "numbers": [
+        {
+          "name": "District / Regional Office",
+          "number": "04842206131"
+        },
+        {
+          "name": "Alternate Office Line",
+          "number": "04842205550"
+        }
+      ],
+      "gmails": [
+        {
+          "name": "Ernakulam Fire Office",
+          "email": "doekm.frs@kerala.gov.in"
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "title": "Fire & Rescue Emergency Helpline",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Statewide & HQ",
+      "emoji": "🚒",
+      "description": "Kerala Fire & Rescue Services Emergency Control (24x7)",
+      "webUrls": [
+        {
+          "name": "Kerala Govt Portal",
+          "url": "https://kerala.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Fire Emergency 101",
+          "number": "101"
+        },
+        {
+          "name": "Unified Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "title": "Idukki District Fire Office",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Idukki",
+      "emoji": "🚒",
+      "description": "District Fire & Rescue Office, Idukki",
+      "numbers": [
+        {
+          "name": "District Fire Office",
+          "number": "04868272300"
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "title": "Kannur Fire & Rescue Office",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Kannur",
+      "emoji": "🚒",
+      "description": "District & Regional Fire Office, Hospital P.O., Kannur",
+      "numbers": [
+        {
+          "name": "District Fire Office",
+          "number": "04972701092"
+        },
+        {
+          "name": "Regional Fire Office",
+          "number": "04972706101"
+        }
+      ],
+      "gmails": [
+        {
+          "name": "Kannur Fire Office",
+          "email": "adoknr.frs@kerala.gov.in"
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "title": "Kasaragod District Fire Office",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Kasaragod",
+      "emoji": "🚒",
+      "description": "District Fire & Rescue Office, Kasaragod",
+      "numbers": [
+        {
+          "name": "District Fire Office",
+          "number": "04994230101"
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "title": "Kerala Fire & Rescue Headquarters",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Statewide & HQ",
+      "emoji": "🚒",
+      "description": "Fire Force Junction, Pulimoodu P.O., Thiruvananthapuram – 695001",
+      "webUrls": [
+        {
+          "name": "Kerala Govt Portal",
+          "url": "https://kerala.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "HQ Control",
+          "number": "04712320872"
+        },
+        {
+          "name": "HQ Line 2",
+          "number": "04712320868"
+        },
+        {
+          "name": "Tel / Fax",
+          "number": "04712337422"
+        }
+      ],
+      "gmails": [
+        {
+          "name": "DG FRS Office",
+          "email": "dg.frs@kerala.gov.in"
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "title": "Kollam District Fire Office",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Kollam",
+      "emoji": "🚒",
+      "description": "District Fire & Rescue Office, Kollam",
+      "numbers": [
+        {
+          "name": "District Fire Office",
+          "number": "04742746200"
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "title": "Kottayam Fire & Rescue Office",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Kottayam",
+      "emoji": "🚒",
+      "description": "District & Regional Fire Office, Kottayam",
+      "numbers": [
+        {
+          "name": "District / Regional Office",
+          "number": "04812567444"
+        }
+      ],
+      "gmails": [
+        {
+          "name": "Kottayam Fire Office",
+          "email": "doktm.frs@kerala.gov.in"
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "title": "Kozhikode Fire & Rescue Office",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Kozhikode",
+      "emoji": "🚒",
+      "description": "District & Regional Fire Office, Meenchantha, Kozhikode",
+      "numbers": [
+        {
+          "name": "District / Regional Office",
+          "number": "04952323191"
+        },
+        {
+          "name": "Alternate Office Line",
+          "number": "04952321654"
+        }
+      ],
+      "gmails": [
+        {
+          "name": "Kozhikode Fire Office",
+          "email": "dokkd.frs@kerala.gov.in"
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "title": "Malappuram District Fire Office",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Malappuram",
+      "emoji": "🚒",
+      "description": "District Fire & Rescue Office, Malappuram",
+      "numbers": [
+        {
+          "name": "District Fire Office",
+          "number": "04832734800"
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "title": "Palakkad Fire & Rescue Office",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Palakkad",
+      "emoji": "🚒",
+      "description": "District & Regional Fire Office, Civil Station, Palakkad",
+      "numbers": [
+        {
+          "name": "District / Regional Office",
+          "number": "04912505701"
+        }
+      ],
+      "gmails": [
+        {
+          "name": "Palakkad Fire Office",
+          "email": "dopkd.frs@kerala.gov.in"
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "title": "Pathanamthitta District Fire Office",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Pathanamthitta",
+      "emoji": "🚒",
+      "description": "District Fire & Rescue Office, Pathanamthitta",
+      "numbers": [
+        {
+          "name": "District Fire Office",
+          "number": "04682222001"
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "title": "Thiruvananthapuram Fire & Rescue Office",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Thiruvananthapuram",
+      "emoji": "🚒",
+      "description": "District & Regional Fire Office, Thiruvananthapuram",
+      "numbers": [
+        {
+          "name": "District Fire Office",
+          "number": "04712333101"
+        },
+        {
+          "name": "Regional Fire Office",
+          "number": "04712322354"
+        }
+      ],
+      "gmails": [
+        {
+          "name": "TVM Fire Office",
+          "email": "dotvm.frs@kerala.gov.in"
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "title": "Thrissur District Fire Office",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Thrissur",
+      "emoji": "🚒",
+      "description": "District Fire & Rescue Office, Thrissur",
+      "numbers": [
+        {
+          "name": "District Fire Office",
+          "number": "04872423650"
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "title": "Wayanad District Fire Office",
+      "category": "Fire Force",
+      "state": "Kerala",
+      "district": "Wayanad",
+      "emoji": "🚒",
+      "description": "District Fire & Rescue Office, Wayanad",
+      "numbers": [
+        {
+          "name": "District Fire Office",
+          "number": "04936202333"
+        }
+      ]
+    },
     {
       "id": 2,
       "title": "Adoor",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Pathanamthitta",
       "emoji": "🚌",
       "description": "KSRTC Adoor Depot • District: Pathanamthitta • Zone: SOUTH",
       "webUrls": [
@@ -33,6 +356,7 @@
       "title": "Alappuzha",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Alappuzha",
       "emoji": "🚌",
       "description": "KSRTC Alappuzha Depot • District: Alappuzha • Zone: CENTRAL",
       "webUrls": [
@@ -59,6 +383,7 @@
       "title": "Aluva",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Ernakulam",
       "emoji": "🚌",
       "description": "KSRTC Aluva Depot • District: Ernakulam • Zone: SOUTH",
       "webUrls": [
@@ -85,6 +410,7 @@
       "title": "Anayara",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Anayara Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -111,6 +437,7 @@
       "title": "Ankamali",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Ernakulam",
       "emoji": "🚌",
       "description": "KSRTC Ankamali Depot • District: Ernakulam • Zone: CENTRAL",
       "webUrls": [
@@ -137,6 +464,7 @@
       "title": "Aryanad",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Aryanad Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -163,6 +491,7 @@
       "title": "Aryankavu",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kollam",
       "emoji": "🚌",
       "description": "KSRTC Aryankavu Depot • District: Kollam • Zone: SOUTH",
       "webUrls": [
@@ -189,6 +518,7 @@
       "title": "Attingal",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Attingal Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -214,7 +544,8 @@
       "id": 10,
       "title": "Bangalore",
       "category": "KSRTC",
-      "state": "Karnataka",
+      "state": "Kerala",
+      "district": "Bengaluru (Outside Kerala)",
       "emoji": "🚌",
       "description": "KSRTC Bangalore Depot • District: Bengaluru",
       "webUrls": [
@@ -241,6 +572,7 @@
       "title": "Chadayamangalam",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kollam",
       "emoji": "🚌",
       "description": "KSRTC Chadayamangalam Depot • District: Kollam • Zone: SOUTH",
       "webUrls": [
@@ -267,6 +599,7 @@
       "title": "Chalakudy",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thrissur",
       "emoji": "🚌",
       "description": "KSRTC Chalakudy Depot • District: Thrissur • Zone: CENTRAL",
       "webUrls": [
@@ -293,6 +626,7 @@
       "title": "Changanassery",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kottayam",
       "emoji": "🚌",
       "description": "KSRTC Changanassery Depot • District: Kottayam • Zone: CENTRAL",
       "webUrls": [
@@ -319,6 +653,7 @@
       "title": "Chathannur",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kollam",
       "emoji": "🚌",
       "description": "KSRTC Chathannur Depot • District: Kollam • Zone: SOUTH",
       "webUrls": [
@@ -345,6 +680,7 @@
       "title": "Chenganoor",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Alappuzha",
       "emoji": "🚌",
       "description": "KSRTC Chenganoor Depot • District: Alappuzha • Zone: CENTRAL",
       "webUrls": [
@@ -371,6 +707,7 @@
       "title": "Cherthala",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Alappuzha",
       "emoji": "🚌",
       "description": "KSRTC Cherthala Depot • District: Alappuzha • Zone: CENTRAL",
       "webUrls": [
@@ -397,6 +734,7 @@
       "title": "Cheruthoni",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Idukki",
       "emoji": "🚌",
       "description": "KSRTC Cheruthoni Depot • District: Idukki • Zone: NORTH",
       "webUrls": [
@@ -417,6 +755,7 @@
       "title": "Chitoor",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Palakkad",
       "emoji": "🚌",
       "description": "KSRTC Chitoor Depot • District: Palakkad • Zone: NORTH",
       "webUrls": [
@@ -443,6 +782,7 @@
       "title": "Edathuva",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Alappuzha",
       "emoji": "🚌",
       "description": "KSRTC Edathuva Depot • District: Alappuzha • Zone: CENTRAL",
       "webUrls": [
@@ -469,6 +809,7 @@
       "title": "Eenchakkal",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Eenchakkal Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -495,6 +836,7 @@
       "title": "Eerattupettah",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kottayam",
       "emoji": "🚌",
       "description": "KSRTC Eerattupettah Depot • District: Kottayam • Zone: CENTRAL",
       "webUrls": [
@@ -521,6 +863,7 @@
       "title": "Ernakulam",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Ernakulam",
       "emoji": "🚌",
       "description": "KSRTC Ernakulam Depot • District: Ernakulam • Zone: CENTRAL",
       "webUrls": [
@@ -547,6 +890,7 @@
       "title": "Erumely",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kottayam",
       "emoji": "🚌",
       "description": "KSRTC Erumely Depot • District: Kottayam • Zone: CENTRAL",
       "webUrls": [
@@ -573,6 +917,7 @@
       "title": "Guruvayoor",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thrissur",
       "emoji": "🚌",
       "description": "KSRTC Guruvayoor Depot • District: Thrissur • Zone: CENTRAL",
       "webUrls": [
@@ -599,6 +944,7 @@
       "title": "Harippad",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Alappuzha",
       "emoji": "🚌",
       "description": "KSRTC Harippad Depot • District: Alappuzha • Zone: CENTRAL",
       "webUrls": [
@@ -625,6 +971,7 @@
       "title": "Irinjalakkuda",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thrissur",
       "emoji": "🚌",
       "description": "KSRTC Irinjalakkuda Depot • District: Thrissur • Zone: CENTRAL",
       "webUrls": [
@@ -651,6 +998,7 @@
       "title": "KSRTC Control Room & Helpline",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Statewide / Control Room",
       "emoji": "🚌",
       "description": "24x7 KSRTC Central Control Room, Toll-Free Customer Support & SWIFT Enquiry",
       "webUrls": [
@@ -713,6 +1061,7 @@
       "title": "Kalpetta",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Wayanad",
       "emoji": "🚌",
       "description": "KSRTC Kalpetta Depot • District: Wayanad • Zone: NORTH",
       "webUrls": [
@@ -739,6 +1088,7 @@
       "title": "Kanhangad",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kasaragod",
       "emoji": "🚌",
       "description": "KSRTC Kanhangad Depot • District: Kasaragod • Zone: NORTH",
       "webUrls": [
@@ -765,6 +1115,7 @@
       "title": "Kaniyapuram",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Kaniyapuram Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -791,6 +1142,7 @@
       "title": "Kannur",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kannur",
       "emoji": "🚌",
       "description": "KSRTC Kannur Depot • District: Kannur • Zone: NORTH",
       "webUrls": [
@@ -817,6 +1169,7 @@
       "title": "Karunagapally",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kollam",
       "emoji": "🚌",
       "description": "KSRTC Karunagapally Depot • District: Kollam • Zone: SOUTH",
       "webUrls": [
@@ -843,6 +1196,7 @@
       "title": "Kasaragod",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kasaragod",
       "emoji": "🚌",
       "description": "KSRTC Kasaragod Depot • District: Kasaragod • Zone: NORTH",
       "webUrls": [
@@ -869,6 +1223,7 @@
       "title": "Kattakada",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Kattakada Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -895,6 +1250,7 @@
       "title": "Kattappana",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Idukki",
       "emoji": "🚌",
       "description": "KSRTC Kattappana Depot • District: Idukki • Zone: CENTRAL",
       "webUrls": [
@@ -925,6 +1281,7 @@
       "title": "Kayamkulam",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Alappuzha",
       "emoji": "🚌",
       "description": "KSRTC Kayamkulam Depot • District: Alappuzha • Zone: CENTRAL",
       "webUrls": [
@@ -955,6 +1312,7 @@
       "title": "Kilimanoor",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Kilimanoor Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -985,6 +1343,7 @@
       "title": "Kodungaloor",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thrissur",
       "emoji": "🚌",
       "description": "KSRTC Kodungaloor Depot • District: Thrissur • Zone: CENTRAL",
       "webUrls": [
@@ -1011,6 +1370,7 @@
       "title": "Kollam",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kollam",
       "emoji": "🚌",
       "description": "KSRTC Kollam Depot • District: Kollam • Zone: SOUTH",
       "webUrls": [
@@ -1037,6 +1397,7 @@
       "title": "Konni",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Pathanamthitta",
       "emoji": "🚌",
       "description": "KSRTC Konni Depot • District: Pathanamthitta • Zone: SOUTH",
       "webUrls": [
@@ -1063,6 +1424,7 @@
       "title": "Koothattukulam",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Ernakulam",
       "emoji": "🚌",
       "description": "KSRTC Koothattukulam Depot • District: Ernakulam • Zone: CENTRAL",
       "webUrls": [
@@ -1089,6 +1451,7 @@
       "title": "Kothamangalam",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Ernakulam",
       "emoji": "🚌",
       "description": "KSRTC Kothamangalam Depot • District: Ernakulam • Zone: CENTRAL",
       "webUrls": [
@@ -1119,6 +1482,7 @@
       "title": "Kottarakkara",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kollam",
       "emoji": "🚌",
       "description": "KSRTC Kottarakkara Depot • District: Kollam • Zone: SOUTH",
       "webUrls": [
@@ -1145,6 +1509,7 @@
       "title": "Kottayam",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kottayam",
       "emoji": "🚌",
       "description": "KSRTC Kottayam Depot • District: Kottayam • Zone: CENTRAL",
       "webUrls": [
@@ -1175,6 +1540,7 @@
       "title": "Kozhikode",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kozhikode",
       "emoji": "🚌",
       "description": "KSRTC Kozhikode Depot • District: Kozhikode • Zone: NORTH",
       "webUrls": [
@@ -1201,6 +1567,7 @@
       "title": "Kulathupuzha",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kollam",
       "emoji": "🚌",
       "description": "KSRTC Kulathupuzha Depot • District: Kollam • Zone: SOUTH",
       "webUrls": [
@@ -1227,6 +1594,7 @@
       "title": "Kumaly",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Idukki",
       "emoji": "🚌",
       "description": "KSRTC Kumaly Depot • District: Idukki • Zone: CENTRAL",
       "webUrls": [
@@ -1257,6 +1625,7 @@
       "title": "Mala",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thrissur",
       "emoji": "🚌",
       "description": "KSRTC Mala Depot • District: Thrissur • Zone: CENTRAL",
       "webUrls": [
@@ -1283,6 +1652,7 @@
       "title": "Malappuram",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Malappuram",
       "emoji": "🚌",
       "description": "KSRTC Malappuram Depot • District: Malappuram • Zone: NORTH",
       "webUrls": [
@@ -1309,6 +1679,7 @@
       "title": "Mallapally",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Pathanamthitta",
       "emoji": "🚌",
       "description": "KSRTC Mallapally Depot • District: Pathanamthitta • Zone: SOUTH",
       "webUrls": [
@@ -1335,6 +1706,7 @@
       "title": "Mananthavady",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Wayanad",
       "emoji": "🚌",
       "description": "KSRTC Mananthavady Depot • District: Wayanad • Zone: NORTH",
       "webUrls": [
@@ -1361,6 +1733,7 @@
       "title": "Mannarghat",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Palakkad",
       "emoji": "🚌",
       "description": "KSRTC Mannarghat Depot • District: Palakkad • Zone: NORTH",
       "webUrls": [
@@ -1387,6 +1760,7 @@
       "title": "Mavelikara",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Alappuzha",
       "emoji": "🚌",
       "description": "KSRTC Mavelikara Depot • District: Alappuzha • Zone: CENTRAL",
       "webUrls": [
@@ -1413,6 +1787,7 @@
       "title": "Moolamattom",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Idukki",
       "emoji": "🚌",
       "description": "KSRTC Moolamattom Depot • District: Idukki • Zone: CENTRAL",
       "webUrls": [
@@ -1439,6 +1814,7 @@
       "title": "Moovattupuzha",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Ernakulam",
       "emoji": "🚌",
       "description": "KSRTC Moovattupuzha Depot • District: Ernakulam • Zone: CENTRAL",
       "webUrls": [
@@ -1465,6 +1841,7 @@
       "title": "Munnar",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Idukki",
       "emoji": "🚌",
       "description": "KSRTC Munnar Depot • District: Idukki • Zone: CENTRAL",
       "webUrls": [
@@ -1495,6 +1872,7 @@
       "title": "Nedumangad",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Nedumangad Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -1521,6 +1899,7 @@
       "title": "Nedumkandam",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Idukki",
       "emoji": "🚌",
       "description": "KSRTC Nedumkandam Depot • District: Idukki • Zone: CENTRAL",
       "webUrls": [
@@ -1547,6 +1926,7 @@
       "title": "Neyyatinkara",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Neyyatinkara Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -1573,6 +1953,7 @@
       "title": "Nilambur",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Malappuram",
       "emoji": "🚌",
       "description": "KSRTC Nilambur Depot • District: Malappuram • Zone: NORTH",
       "webUrls": [
@@ -1599,6 +1980,7 @@
       "title": "North Paravur",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Ernakulam",
       "emoji": "🚌",
       "description": "KSRTC North Paravur Depot • District: Ernakulam • Zone: CENTRAL",
       "webUrls": [
@@ -1625,6 +2007,7 @@
       "title": "Pala",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kottayam",
       "emoji": "🚌",
       "description": "KSRTC Pala Depot • District: Kottayam • Zone: CENTRAL",
       "webUrls": [
@@ -1651,6 +2034,7 @@
       "title": "Palakkad",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Palakkad",
       "emoji": "🚌",
       "description": "KSRTC Palakkad Depot • District: Palakkad • Zone: NORTH",
       "webUrls": [
@@ -1677,6 +2061,7 @@
       "title": "Palode",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Palode Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -1703,6 +2088,7 @@
       "title": "Pamba",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Pathanamthitta",
       "emoji": "🚌",
       "description": "KSRTC Pamba Depot • District: Pathanamthitta • Zone: SOUTH",
       "webUrls": [
@@ -1729,6 +2115,7 @@
       "title": "Pandalam",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Pathanamthitta",
       "emoji": "🚌",
       "description": "KSRTC Pandalam Depot • District: Pathanamthitta • Zone: SOUTH",
       "webUrls": [
@@ -1755,6 +2142,7 @@
       "title": "Pappanamcode",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Pappanamcode Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -1781,6 +2169,7 @@
       "title": "Parassala",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Parassala Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -1815,6 +2204,7 @@
       "title": "Pathanamthitta",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Pathanamthitta",
       "emoji": "🚌",
       "description": "KSRTC Pathanamthitta Depot • District: Pathanamthitta • Zone: SOUTH",
       "webUrls": [
@@ -1841,6 +2231,7 @@
       "title": "Pathanapuram",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kollam",
       "emoji": "🚌",
       "description": "KSRTC Pathanapuram Depot • District: Kollam • Zone: SOUTH",
       "webUrls": [
@@ -1867,6 +2258,7 @@
       "title": "Payyanur",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kannur",
       "emoji": "🚌",
       "description": "KSRTC Payyanur Depot • District: Kannur • Zone: NORTH",
       "webUrls": [
@@ -1893,6 +2285,7 @@
       "title": "Perinthamanna",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Malappuram",
       "emoji": "🚌",
       "description": "KSRTC Perinthamanna Depot • District: Malappuram • Zone: NORTH",
       "webUrls": [
@@ -1919,6 +2312,7 @@
       "title": "Peroorkada",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Peroorkada Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -1945,6 +2339,7 @@
       "title": "Perumbavoor",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Ernakulam",
       "emoji": "🚌",
       "description": "KSRTC Perumbavoor Depot • District: Ernakulam • Zone: CENTRAL",
       "webUrls": [
@@ -1971,6 +2366,7 @@
       "title": "Piravom",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Ernakulam",
       "emoji": "🚌",
       "description": "KSRTC Piravom Depot • District: Ernakulam • Zone: CENTRAL",
       "webUrls": [
@@ -1997,6 +2393,7 @@
       "title": "Ponkunnam",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kottayam",
       "emoji": "🚌",
       "description": "KSRTC Ponkunnam Depot • District: Kottayam • Zone: CENTRAL",
       "webUrls": [
@@ -2023,6 +2420,7 @@
       "title": "Ponnani",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Malappuram",
       "emoji": "🚌",
       "description": "KSRTC Ponnani Depot • District: Malappuram • Zone: NORTH",
       "webUrls": [
@@ -2053,6 +2451,7 @@
       "title": "Poovar",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Poovar Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -2079,6 +2478,7 @@
       "title": "Punalur",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kollam",
       "emoji": "🚌",
       "description": "KSRTC Punalur Depot • District: Kollam • Zone: SOUTH",
       "webUrls": [
@@ -2109,6 +2509,7 @@
       "title": "Puthukkadu",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thrissur",
       "emoji": "🚌",
       "description": "KSRTC Puthukkadu Depot • District: Thrissur • Zone: CENTRAL",
       "webUrls": [
@@ -2135,6 +2536,7 @@
       "title": "Ranni",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Pathanamthitta",
       "emoji": "🚌",
       "description": "KSRTC Ranni Depot • District: Pathanamthitta • Zone: SOUTH",
       "webUrls": [
@@ -2161,6 +2563,7 @@
       "title": "Sulthan Bathery",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Wayanad",
       "emoji": "🚌",
       "description": "KSRTC Sulthan Bathery Depot • District: Wayanad • Zone: NORTH",
       "webUrls": [
@@ -2187,6 +2590,7 @@
       "title": "Thalassery",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kannur",
       "emoji": "🚌",
       "description": "KSRTC Thalassery Depot • District: Kannur • Zone: NORTH",
       "webUrls": [
@@ -2213,6 +2617,7 @@
       "title": "Thamarassery",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kozhikode",
       "emoji": "🚌",
       "description": "KSRTC Thamarassery Depot • District: Kozhikode • Zone: NORTH",
       "webUrls": [
@@ -2239,6 +2644,7 @@
       "title": "Thiruvalla",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Pathanamthitta",
       "emoji": "🚌",
       "description": "KSRTC Thiruvalla Depot • District: Pathanamthitta • Zone: SOUTH",
       "webUrls": [
@@ -2265,6 +2671,7 @@
       "title": "Thiruvambadi",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kozhikode",
       "emoji": "🚌",
       "description": "KSRTC Thiruvambadi Depot • District: Kozhikode • Zone: NORTH",
       "webUrls": [
@@ -2291,6 +2698,7 @@
       "title": "Thodupuzha",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Idukki",
       "emoji": "🚌",
       "description": "KSRTC Thodupuzha Depot • District: Idukki • Zone: CENTRAL",
       "webUrls": [
@@ -2317,6 +2725,7 @@
       "title": "Thottilpalam",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kozhikode",
       "emoji": "🚌",
       "description": "KSRTC Thottilpalam Depot • District: Kozhikode • Zone: NORTH",
       "webUrls": [
@@ -2343,6 +2752,7 @@
       "title": "Thrissur",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thrissur",
       "emoji": "🚌",
       "description": "KSRTC Thrissur Depot • District: Thrissur • Zone: CENTRAL",
       "webUrls": [
@@ -2369,6 +2779,7 @@
       "title": "Tvm Central",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Tvm Central Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -2399,6 +2810,7 @@
       "title": "Tvm City",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Tvm City Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -2429,6 +2841,7 @@
       "title": "Vadakara",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kozhikode",
       "emoji": "🚌",
       "description": "KSRTC Vadakara Depot • District: Kozhikode • Zone: NORTH",
       "webUrls": [
@@ -2455,6 +2868,7 @@
       "title": "Vadakkanchery",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Palakkad",
       "emoji": "🚌",
       "description": "KSRTC Vadakkanchery Depot • District: Palakkad • Zone: NORTH",
       "webUrls": [
@@ -2481,6 +2895,7 @@
       "title": "Vaikom",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Kottayam",
       "emoji": "🚌",
       "description": "KSRTC Vaikom Depot • District: Kottayam • Zone: CENTRAL",
       "webUrls": [
@@ -2507,6 +2922,7 @@
       "title": "Vellanad",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Vellanad Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -2533,6 +2949,7 @@
       "title": "Vellarada",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Vellarada Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -2559,6 +2976,7 @@
       "title": "Venjaramoodu",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Venjaramoodu Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -2585,6 +3003,7 @@
       "title": "Vikasbhavan",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Vikasbhavan Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -2615,6 +3034,7 @@
       "title": "Vithura",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Vithura Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -2641,6 +3061,7 @@
       "title": "Vizhinjam",
       "category": "KSRTC",
       "state": "Kerala",
+      "district": "Thiruvananthapuram",
       "emoji": "🚌",
       "description": "KSRTC Vizhinjam Depot • District: Thiruvananthapuram • Zone: SOUTH",
       "webUrls": [
@@ -2659,6 +3080,635 @@
         {
           "name": "Vizhinjam Depot Email",
           "email": "vzm@kerala.gov.in"
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "title": "Alappuzha District Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Alappuzha",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://alappuzha.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "title": "Child Line Helpline",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Statewide Helplines",
+      "emoji": "🚓",
+      "description": "Emergency support and protection for children",
+      "webUrls": [
+        {
+          "name": "Kerala Police Contacts",
+          "url": "https://keralapolice.gov.in/page/contacts"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Child Line",
+          "number": "1098"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "title": "Crime Stopper Helpline",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Statewide Helplines",
+      "emoji": "🚓",
+      "description": "Confidentially report crimes & criminal activity",
+      "webUrls": [
+        {
+          "name": "Kerala Police Contacts",
+          "url": "https://keralapolice.gov.in/page/contacts"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Crime Stopper",
+          "number": "1090"
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "title": "Cyber Crime & Financial Fraud Helpline",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Statewide Helplines",
+      "emoji": "🚓",
+      "description": "Report online financial fraud & cyber crimes immediately",
+      "webUrls": [
+        {
+          "name": "Cyber Crime Portal",
+          "url": "https://cybercrime.gov.in/"
+        },
+        {
+          "name": "Kerala Police Contacts",
+          "url": "https://keralapolice.gov.in/page/contacts"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Cyber Helpline",
+          "number": "1930"
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "title": "Emergency Police Helpline (ERSS)",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Statewide Helplines",
+      "emoji": "🚓",
+      "description": "All-in-one Kerala Police Emergency Response (24x7)",
+      "webUrls": [
+        {
+          "name": "Kerala Police Contacts",
+          "url": "https://keralapolice.gov.in/page/contacts"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        },
+        {
+          "name": "Legacy Police 100",
+          "number": "100"
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "title": "Ernakulam Rural Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Ernakulam",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://ernakulamrural.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "title": "Highway Alert & Traffic Emergency",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Statewide Helplines",
+      "emoji": "🚓",
+      "description": "Highway patrol and road emergency assistance",
+      "webUrls": [
+        {
+          "name": "Kerala Police Contacts",
+          "url": "https://keralapolice.gov.in/page/contacts"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Highway Alert",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "title": "Idukki District Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Idukki",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://idukki.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "title": "Kannur City Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Kannur",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://kannurcity.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "title": "Kannur Rural Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Kannur",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://kannurrural.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "title": "Kasaragod District Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Kasaragod",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://kasaragod.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "title": "Kerala Police Control & Intelligence",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Statewide Helplines",
+      "emoji": "🚓",
+      "description": "State Police Message Centre & Intelligence Alert Desk",
+      "webUrls": [
+        {
+          "name": "Kerala Police Contacts",
+          "url": "https://keralapolice.gov.in/page/contacts"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Police Message Centre",
+          "number": "9497900000"
+        },
+        {
+          "name": "Intelligence Alert",
+          "number": "9497999900"
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "title": "Kochi City Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Ernakulam",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://kochicity.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "title": "Kollam City Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Kollam",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://kollamcity.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "title": "Kollam Rural Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Kollam",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://kollamrural.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "title": "Kottayam District Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Kottayam",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://kottayam.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "title": "Kozhikode City Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Kozhikode",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://kozhikodecity.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "title": "Kozhikode Rural Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Kozhikode",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://kozhikoderural.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "title": "Malappuram District Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Malappuram",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://malappuram.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "title": "Palakkad District Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Palakkad",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://palakkad.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "title": "Pathanamthitta District Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Pathanamthitta",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://pathanamthitta.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "title": "Railway Police Alert",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Statewide Helplines",
+      "emoji": "🚓",
+      "description": "Kerala Police Railway safety & emergency alert number",
+      "webUrls": [
+        {
+          "name": "Kerala Police Contacts",
+          "url": "https://keralapolice.gov.in/page/contacts"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Railway Alert",
+          "number": "9846200100"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "title": "Thiruvananthapuram City Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Thiruvananthapuram",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://tvmcity.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "title": "Thiruvananthapuram Rural Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Thiruvananthapuram",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://tvmrural.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "title": "Thrissur City Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Thrissur",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://thrissurcity.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "title": "Thrissur Rural Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Thrissur",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://thrissurrural.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "title": "Wayanad District Police",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Wayanad",
+      "emoji": "🚓",
+      "description": "District Police Portal & Station Directory",
+      "webUrls": [
+        {
+          "name": "District Police Portal",
+          "url": "https://wayanad.keralapolice.gov.in/"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "title": "Women Helpline & Pink Patrol",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Statewide Helplines",
+      "emoji": "🚓",
+      "description": "24x7 Police safety & assistance for women in Kerala",
+      "webUrls": [
+        {
+          "name": "Kerala Police Contacts",
+          "url": "https://keralapolice.gov.in/page/contacts"
+        }
+      ],
+      "numbers": [
+        {
+          "name": "Pink Patrol",
+          "number": "1515"
+        },
+        {
+          "name": "Women Helpline",
+          "number": "1091"
+        },
+        {
+          "name": "Emergency 112",
+          "number": "112"
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "title": "Yodhav Anti-Narcotics Wing",
+      "category": "Kerala Police",
+      "state": "Kerala",
+      "district": "Statewide Helplines",
+      "emoji": "🚓",
+      "description": "Report drug abuse & narcotics trafficking confidentially on WhatsApp",
+      "webUrls": [
+        {
+          "name": "Kerala Police Portal",
+          "url": "https://keralapolice.gov.in/"
+        }
+      ],
+      "whatsappNumbers": [
+        {
+          "name": "Yodhav WhatsApp",
+          "number": "9995966666"
         }
       ]
     }
