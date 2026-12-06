@@ -1,1 +1,15 @@
-Hi
+{
+  "schemaVersion": 1,
+  "notificationCount": 1,
+  "notifications": [
+    {
+      "id": 1,
+      "title": "Happy Christmas",
+      "paragraph": "വീണ്ടും ഒരു ക്രിസ്മസ് കാലം .ഏവർക്കും ക്രിസ്തുമസ് ആശംസകൾ",
+      "startDate": "2026-12-01",
+      "validDays": 31,
+      "endDate": "2026-12-31",
+      "timeLabel": "1 Dec 2026"
+    }
+  ]
+}
